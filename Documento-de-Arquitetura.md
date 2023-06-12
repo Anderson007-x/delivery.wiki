@@ -6,6 +6,7 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
 
 # 2. Visão dos Casos de Uso
+![casodeuso drawio](https://github.com/Anderson007-x/delivery/assets/127786957/54e1e108-2017-4190-9c02-019d1db09506)
 
 ##  2.1 Atores de Casos de Uso
 
@@ -36,6 +37,8 @@ UC09 - Ser notificado | Ser notificado quando o pedido estiver pronto.
 
 # 3. Visão Lógica
 ## 3.1 Classe
+
+![class drawio](https://github.com/Anderson007-x/delivery/assets/127786957/0041488f-74f3-4b2a-bcb4-5baed0ce3765)
 
 
 
